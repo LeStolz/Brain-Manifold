@@ -25,7 +25,7 @@ Pour commencer, vous devez :
 
 Les données appartiennent à la variété
 
-$$ SPD(n) = \left\{ \Sigma \in \mathbb{R}^{n \times n} \mid \Sigma^\top = \Sigma,\\; x^\top \Sigma x > 0 \quad \forall x \ne 0 \right\}, \qquad n = 28. $$
+$$ SPD(n) = \{ \Sigma \in \mathbb{R}^{n \times n} \mid \Sigma^\top = \Sigma,\\; x^\top \Sigma x > 0 \quad \forall x \ne 0 \}, \qquad n = 28. $$
 
 C'est un **cône ouvert** de l'espace des matrices symétriques, de dimension
 
